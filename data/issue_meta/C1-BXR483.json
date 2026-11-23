@@ -1,0 +1,108 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "Libratum Investment Management Limited",
+  "natural": "Libratum",
+  "ceref": "BXR483",
+  "address": "Level 15, AIA Central, No. 1 Connaught Road Central, Central, Hong Kong",
+  "ros": [
+    {
+      "name": "CHAN Kai Chun",
+      "ceref": "APQ512"
+    },
+    {
+      "name": "LEE Jae Chel",
+      "ceref": "ALI391"
+    }
+  ],
+  "primary_ro": "CHAN Kai Chun",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXR483/details?locale=en",
+  "email_subject": "Congratulations on Libratum's SFC Type 9 license",
+  "email_body": "Dear Hklicensing and Libratum Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on Libratum's recent Type 9 licensing with the SFC.\n\nFor illiquid managers like yourself, as you get ready to start deploying capital, the recurring question is how to mark private positions in a way that holds up with LPs and auditors. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "C1-v4-PV",
+  "email_body_hash": "fa84c08625",
+  "email_candidates": [
+    {
+      "email": "jlee@libratuminvestment.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "LEE Jae Chel",
+      "score": 84,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 84 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "hklicensing@libratuminvestment.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-23T01:24:53.598163+00:00"
+    },
+    {
+      "email": "kaichun.chan@libratuminvestment.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CHAN Kai Chun"
+    },
+    {
+      "email": "kaichunchan@libratuminvestment.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CHAN Kai Chun"
+    },
+    {
+      "email": "kchan@libratuminvestment.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CHAN Kai Chun"
+    },
+    {
+      "email": "jaechel.lee@libratuminvestment.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LEE Jae Chel"
+    },
+    {
+      "email": "jaechellee@libratuminvestment.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LEE Jae Chel"
+    },
+    {
+      "email": "info@libratuminvestment.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@libratuminvestment.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@libratuminvestment.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "private_equity,real_assets,public_equity",
+  "illiq_likelihood": "high",
+  "aum_raw_string": "$50B+ Assets Under Management",
+  "aum_usd_m": "50000",
+  "parent_org": "Libratum Capital",
+  "classification_source": "website",
+  "website_accuracy": "probable",
+  "sfc_filed_website": "libratuminvestment.com",
+  "hunter_hits": [
+    {
+      "email": "jlee@libratuminvestment.com",
+      "score": 84,
+      "ro": "LEE Jae Chel",
+      "fetched_at_utc": "2026-11-23T01:38:53.751715+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-11-23T01:38:53.751734+00:00"
+}

@@ -1,0 +1,86 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "Polymer Wealth Management Company Limited",
+  "natural": "Polymer Wealth",
+  "ceref": "BRI951",
+  "ros": [
+    {
+      "name": "LOK Wai",
+      "ceref": "AEL915"
+    }
+  ],
+  "primary_ro": "LOK Wai",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BRI951/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at Polymer Wealth",
+  "email_body": "Dear Wai,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at Polymer Wealth.\n\nFor illiquid managers like yourself, the marks the RO signs off on tend to be the most scrutinised line items on the books — LPs want comfort, auditors want defensibility, and internal-only marks usually invite more questions than they close. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — robust independent valuations across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "R1-v3-PV",
+  "email_body_hash": "016bbcf0b4",
+  "email_candidates": [
+    {
+      "email": "wai.lok@polymerwm.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "LOK Wai",
+      "score": 96,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 96 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "johnny.zuo@polymerwm.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-23T01:24:53.609776+00:00"
+    },
+    {
+      "email": "info@polymerwm.com",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "wailok@polymerwm.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LOK Wai"
+    },
+    {
+      "email": "wlok@polymerwm.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LOK Wai"
+    },
+    {
+      "email": "contact@polymerwm.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@polymerwm.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "private_equity,multi",
+  "illiq_likelihood": "medium",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "website",
+  "website_accuracy": "verified",
+  "sfc_filed_website": "http://www.polymerwm.com",
+  "hunter_hits": [
+    {
+      "email": "wai.lok@polymerwm.com",
+      "score": 96,
+      "ro": "LOK Wai",
+      "fetched_at_utc": "2026-11-23T01:35:27.270398+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-11-23T01:35:27.270417+00:00"
+}

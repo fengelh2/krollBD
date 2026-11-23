@@ -1,0 +1,58 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "Wonderland International Asset Management Limited",
+  "natural": "Wonderland International",
+  "ceref": "BGP105",
+  "ros": [
+    {
+      "name": "LIU Shiyu",
+      "ceref": "BXY148"
+    }
+  ],
+  "primary_ro": "LIU Shiyu",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BGP105/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at Wonderland International",
+  "email_body": "Dear Shiyu,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at Wonderland International.\n\nFor illiquid managers like yourself, the marks the RO signs off on tend to be the most scrutinised line items on the books — LPs want comfort, auditors want defensibility, and internal-only marks usually invite more questions than they close. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — robust independent valuations across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "R1-v3-PV",
+  "email_body_hash": "e34c31ab6d",
+  "email_candidates": [
+    {
+      "email": "shiyuliu@wondint.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "LIU Shiyu",
+      "score": 99,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 99 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "info@wondint.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-23T01:24:53.607475+00:00"
+    }
+  ],
+  "asset_classes": "private_equity,public_equity",
+  "illiq_likelihood": "medium",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "Wonderland Capital International Holdings Limited",
+  "classification_source": "website",
+  "website_accuracy": "probable",
+  "sfc_filed_website": "www.wondint.com",
+  "hunter_hits": [
+    {
+      "email": "shiyuliu@wondint.com",
+      "score": 99,
+      "ro": "LIU Shiyu",
+      "fetched_at_utc": "2026-11-23T01:34:35.118675+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-11-23T01:34:35.118689+00:00"
+}

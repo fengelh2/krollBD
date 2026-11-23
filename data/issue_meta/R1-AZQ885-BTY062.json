@@ -1,0 +1,86 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "Isola Capital Asset Management Limited",
+  "natural": "Isola Capital",
+  "ceref": "AZQ885",
+  "ros": [
+    {
+      "name": "MAN Denise Tin-Ching",
+      "ceref": "BTY062"
+    }
+  ],
+  "primary_ro": "MAN Denise Tin-Ching",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/AZQ885/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at Isola Capital",
+  "email_body": "Dear Denise,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at Isola Capital.\n\nFor illiquid managers like yourself, the marks the RO signs off on tend to be the most scrutinised line items on the books — LPs want comfort, auditors want defensibility, and internal-only marks usually invite more questions than they close. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — robust independent valuations across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "R1-v3-PV",
+  "email_body_hash": "295fe1f662",
+  "email_candidates": [
+    {
+      "email": "dman@isola-capital.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "MAN Denise Tin-Ching",
+      "score": 95,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 95 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "info@isola-capital.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-23T01:24:53.606519+00:00"
+    },
+    {
+      "email": "info@isola-capital.com",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "denise.man@isola-capital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "MAN Denise Tin-Ching"
+    },
+    {
+      "email": "deniseman@isola-capital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "MAN Denise Tin-Ching"
+    },
+    {
+      "email": "contact@isola-capital.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@isola-capital.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "private_equity,private_credit,real_assets,public_equity,public_credit,multi",
+  "illiq_likelihood": "high",
+  "aum_raw_string": "$ 2 B+ Assets Under Advisory or Management",
+  "aum_usd_m": "2000",
+  "parent_org": "",
+  "classification_source": "website",
+  "website_accuracy": "verified",
+  "sfc_filed_website": "www.isola-capital.com",
+  "hunter_hits": [
+    {
+      "email": "dman@isola-capital.com",
+      "score": 95,
+      "ro": "MAN Denise Tin-Ching",
+      "fetched_at_utc": "2026-11-23T01:36:07.649228+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-11-23T01:36:07.649245+00:00"
+}

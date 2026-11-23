@@ -1,0 +1,57 @@
+{
+  "type": "C2",
+  "type_label": "Type 9 retired",
+  "firm": "Shining Capital Management Hong Kong Limited",
+  "natural": "Shining Capital",
+  "ceref": "AWD579",
+  "ros_current": [],
+  "ros_departed": [
+    {
+      "name": "WENG Xiangwei",
+      "ceref": "AFZ494"
+    }
+  ],
+  "primary_ro": "WENG Xiangwei",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/AWD579/details?locale=en",
+  "email_subject": "Shining Capital — Type 9 license transition",
+  "email_body": "Dear Hkall and Shining Capital Management,\n\nThis is Felix from Kroll. I am reaching out in light of publicly disclosed changes to Shining Capital's SFC Type 9 registration, as such transitions often prompt a review of fund-level operating and advisory arrangements.\n\nFor funds that have largely deployed capital and are managing minority positions requiring limited day-to-day GP involvement, Kroll's Fund Solutions practice supports GPs with a range of later-lifecycle options — particularly around replacement advisory, realization structuring, and cost-efficient ongoing management.\n\nShould this be relevant to you, I would be happy to introduce you to the appropriate colleagues for an informal discussion. If not, please feel free to disregard this note.\n\nKind regards,\nFelix Engelhardt\n",
+  "variant_id": "C2-v2",
+  "email_body_hash": "692d0c22f3",
+  "email_candidates": [
+    {
+      "email": "hkall@shiningfund.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-23T01:24:53.598573+00:00"
+    },
+    {
+      "email": "info@shiningfamily.com",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "info@shiningfund.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@shiningfund.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@shiningfund.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "not_found"
+}

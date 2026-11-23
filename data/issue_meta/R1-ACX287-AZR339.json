@@ -36,35 +36,29 @@
       "fetched_at_utc": "2026-11-16T00:43:29.996114+00:00"
     },
     {
-      "email": "sijia.chen@hsbc.com.hk",
+      "email": "sijiachen@hsbc.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "CHEN Sijia"
     },
     {
-      "email": "sijiachen@hsbc.com.hk",
+      "email": "schen@hsbc.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "CHEN Sijia"
     },
     {
-      "email": "schen@hsbc.com.hk",
-      "kind": "ro_guess",
-      "confidence": "medium",
-      "ro": "CHEN Sijia"
-    },
-    {
-      "email": "info@hsbc.com.hk",
+      "email": "info@hsbc.com",
       "kind": "generic_guess",
       "confidence": "low"
     },
     {
-      "email": "contact@hsbc.com.hk",
+      "email": "contact@hsbc.com",
       "kind": "generic_guess",
       "confidence": "low"
     },
     {
-      "email": "enquiry@hsbc.com.hk",
+      "email": "enquiry@hsbc.com",
       "kind": "generic_guess",
       "confidence": "low"
     }

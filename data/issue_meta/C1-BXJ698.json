@@ -22,10 +22,10 @@
   "primary_ro": "FUNG Tat Chung",
   "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXJ698/details?locale=en",
   "email_subject": "Congratulations on KUN Capital's SFC Type 9 license",
-  "email_body": "Dear Kuncapital and KUN Capital Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on KUN Capital's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "email_body": "Dear Qi and KUN Capital Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on KUN Capital's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
   "bd_lane": "FSCR",
   "variant_id": "C1-v4-FSCR",
-  "email_body_hash": "9454271bf4",
+  "email_body_hash": "525ee8291d",
   "email_candidates": [
     {
       "email": "zhu@kun.com",
@@ -65,71 +65,71 @@
       "fetched_at_utc": "2026-11-16T00:43:29.990445+00:00"
     },
     {
-      "email": "tatchung.fung@kun.global",
+      "email": "tatchung.fung@kun.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "FUNG Tat Chung"
     },
     {
-      "email": "tatchungfung@kun.global",
+      "email": "tatchungfung@kun.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "FUNG Tat Chung"
     },
     {
-      "email": "tfung@kun.global",
+      "email": "tfung@kun.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "FUNG Tat Chung"
     },
     {
-      "email": "yaorong.huang@kun.global",
+      "email": "yaorong.huang@kun.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "HUANG Yaorong"
     },
     {
-      "email": "yaoronghuang@kun.global",
+      "email": "yaoronghuang@kun.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "HUANG Yaorong"
     },
     {
-      "email": "yhuang@kun.global",
+      "email": "yhuang@kun.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "HUANG Yaorong"
     },
     {
-      "email": "qi.zhu@kun.global",
+      "email": "qi.zhu@kun.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "ZHU Qi"
     },
     {
-      "email": "qizhu@kun.global",
+      "email": "qizhu@kun.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "ZHU Qi"
     },
     {
-      "email": "qzhu@kun.global",
+      "email": "qzhu@kun.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "ZHU Qi"
     },
     {
-      "email": "info@kun.global",
+      "email": "info@kun.com",
       "kind": "generic_guess",
       "confidence": "low"
     },
     {
-      "email": "contact@kun.global",
+      "email": "contact@kun.com",
       "kind": "generic_guess",
       "confidence": "low"
     },
     {
-      "email": "enquiry@kun.global",
+      "email": "enquiry@kun.com",
       "kind": "generic_guess",
       "confidence": "low"
     }

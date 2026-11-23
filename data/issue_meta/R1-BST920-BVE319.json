@@ -1,0 +1,90 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "Sinovation (HK) Investment Management Co., Limited",
+  "natural": "Sinovation",
+  "ceref": "BST920",
+  "ros": [
+    {
+      "name": "YANG Xiaolong",
+      "ceref": "BVE319"
+    }
+  ],
+  "primary_ro": "YANG Xiaolong",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BST920/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at Sinovation",
+  "email_body": "Dear Xiaolong,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at Sinovation.\n\nFor illiquid managers like yourself, the marks the RO signs off on tend to be the most scrutinised line items on the books — LPs want comfort, auditors want defensibility, and internal-only marks usually invite more questions than they close. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — robust independent valuations across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "R1-v3-PV",
+  "email_body_hash": "9e7f8bf47c",
+  "email_candidates": [
+    {
+      "email": "yangxiaolong@chuangxin.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "YANG Xiaolong",
+      "score": 96,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 96 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "enquiry.hk@sinovationventures.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-23T01:24:53.610390+00:00"
+    },
+    {
+      "email": "xiaolong.yang@sinovationventures.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "YANG Xiaolong"
+    },
+    {
+      "email": "xiaolongyang@sinovationventures.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "YANG Xiaolong"
+    },
+    {
+      "email": "xyang@sinovationventures.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "YANG Xiaolong"
+    },
+    {
+      "email": "info@sinovationventures.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@sinovationventures.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@sinovationventures.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "private_equity,venture_capital",
+  "illiq_likelihood": "high",
+  "aum_raw_string": "over US$3 billion in assets under management",
+  "aum_usd_m": "3000",
+  "parent_org": "Sinovation Ventures",
+  "classification_source": "website",
+  "website_accuracy": "probable",
+  "hunter_hits": [
+    {
+      "email": "yangxiaolong@chuangxin.com",
+      "score": 96,
+      "ro": "YANG Xiaolong",
+      "fetched_at_utc": "2026-11-23T01:34:50.338190+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-11-23T01:34:50.338206+00:00"
+}

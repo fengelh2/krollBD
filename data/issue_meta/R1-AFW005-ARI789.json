@@ -1,0 +1,72 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "Janus Henderson Investors Hong Kong Limited",
+  "natural": "Janus Henderson Investors",
+  "ceref": "AFW005",
+  "ros": [
+    {
+      "name": "MIO Chi Mei",
+      "ceref": "ARI789"
+    }
+  ],
+  "primary_ro": "MIO Chi Mei",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/AFW005/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at Janus Henderson Investors",
+  "email_body": "Dear Chi Mei,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at Janus Henderson Investors.\n\nFor illiquid managers like yourself, the marks the RO signs off on tend to be the most scrutinised line items on the books — LPs want comfort, auditors want defensibility, and internal-only marks usually invite more questions than they close. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — robust independent valuations across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "R1-v3-PV",
+  "email_body_hash": "47449bbc08",
+  "email_candidates": [
+    {
+      "email": "complianceasia@janushenderson.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-23T01:24:53.604003+00:00"
+    },
+    {
+      "email": "chimei.mio@janushenderson.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "MIO Chi Mei"
+    },
+    {
+      "email": "chimeimio@janushenderson.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "MIO Chi Mei"
+    },
+    {
+      "email": "cmio@janushenderson.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "MIO Chi Mei"
+    },
+    {
+      "email": "info@janushenderson.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@janushenderson.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@janushenderson.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "public_equity,public_credit,multi",
+  "illiq_likelihood": "medium",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "Janus Henderson Group plc",
+  "classification_source": "website",
+  "website_accuracy": "probable",
+  "sfc_filed_website": "www.janushenderson.com",
+  "hunter_hits": [],
+  "hunter_attempted_utc": "2026-11-23T01:35:56.088970+00:00"
+}
