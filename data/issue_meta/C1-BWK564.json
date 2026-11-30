@@ -34,19 +34,19 @@
       "fetched_at_utc": "2026-06-16T02:10:52.087364+00:00"
     },
     {
-      "email": "ifon.chung@hazelsec.com",
-      "kind": "ro_guess",
-      "confidence": "medium",
-      "ro": "CHUNG I Fon"
-    },
-    {
-      "email": "ifonchung@hazelsec.com",
+      "email": "i.chung@hazelsec.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "CHUNG I Fon"
     },
     {
       "email": "ichung@hazelsec.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CHUNG I Fon"
+    },
+    {
+      "email": "ic@hazelsec.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "CHUNG I Fon"

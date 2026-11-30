@@ -1,0 +1,54 @@
+{
+  "type": "C5",
+  "type_label": "Rebrand / name change",
+  "firm": "Seven Elements Asset Management Limited",
+  "old_firm": "Legend Arb Advisors Limited",
+  "natural": "Seven Elements",
+  "ceref": "BJN942",
+  "ros": [
+    {
+      "name": "CHAN David Tsz Wing",
+      "ceref": "ACA315"
+    },
+    {
+      "name": "CHAN Tsun Man, Norman",
+      "ceref": "ABW233"
+    },
+    {
+      "name": "KWOK Wah",
+      "ceref": "AEX602"
+    },
+    {
+      "name": "WANG Jerry Gerui",
+      "ceref": "AVH935"
+    },
+    {
+      "name": "YOUNG Mai San",
+      "ceref": "AFC441"
+    }
+  ],
+  "primary_ro": "CHAN David Tsz Wing",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BJN942/details?locale=en",
+  "email_subject": "Seven Elements — note on the recent rebrand",
+  "email_body": "Dear Seven Elements Management,\n\nThis is Felix from Kroll in Hong Kong. The SFC public register shows that Legend Arb has been renamed to Seven Elements.\n\nRebrands often accompany broader changes — a new sponsor, a strategy refresh, or an organisational reshape — and these moments are often a natural time to revisit fund-level valuation policies and the operating arrangements behind them.\n\nKroll's Portfolio Valuation team works with SFC-regulated managers across Hong Kong on independent fair-value opinions for private equity and credit positions, and our adjacent FSCR colleagues support governance and regulatory engagement. Happy to set up an informal call if any of this would be useful as you transition.\n\nKind regards,\nFelix Engelhardt\n",
+  "variant_id": "C5-v2",
+  "email_body_hash": "26f8abd25c",
+  "email_candidates": [
+    {
+      "email": "info@legendarbadvisors.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-30T02:31:51.413023+00:00"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "unverified",
+  "hunter_hits": [],
+  "hunter_attempted_utc": "2026-11-30T02:53:59.495911+00:00"
+}

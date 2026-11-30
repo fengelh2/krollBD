@@ -1,0 +1,90 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "Full Vision Asset Management Limited",
+  "natural": "Full Vision",
+  "ceref": "BUX553",
+  "ros": [
+    {
+      "name": "TAM Taichi",
+      "ceref": "BKA236"
+    }
+  ],
+  "primary_ro": "TAM Taichi",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BUX553/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at Full Vision",
+  "email_body": "Dear Taichi,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at Full Vision.\n\nFor illiquid managers like yourself, the marks the RO signs off on tend to be the most scrutinised line items on the books — LPs want comfort, auditors want defensibility, and internal-only marks usually invite more questions than they close. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — robust independent valuations across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "R1-v3-PV",
+  "email_body_hash": "e7f3dae5e0",
+  "email_candidates": [
+    {
+      "email": "taichitam@fullvisioncapital.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "TAM Taichi",
+      "score": 99,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 99 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "heidylau@fullvisioncapital.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-30T02:31:51.419420+00:00"
+    },
+    {
+      "email": "general@fullvisioncapital.com",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "taichi.tam@fullvisioncapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "TAM Taichi"
+    },
+    {
+      "email": "ttam@fullvisioncapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "TAM Taichi"
+    },
+    {
+      "email": "info@fullvisioncapital.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@fullvisioncapital.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@fullvisioncapital.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "private_equity,private_credit,real_assets,venture_capital",
+  "illiq_likelihood": "high",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "Full Vision Capital",
+  "classification_source": "website",
+  "website_accuracy": "verified",
+  "hunter_hits": [
+    {
+      "email": "taichitam@fullvisioncapital.com",
+      "score": 99,
+      "ro": "TAM Taichi",
+      "fetched_at_utc": "2026-11-30T02:52:53.932643+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-11-30T02:52:53.932656+00:00"
+}

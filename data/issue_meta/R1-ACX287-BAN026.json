@@ -36,35 +36,29 @@
       "fetched_at_utc": "2026-11-23T01:24:53.603351+00:00"
     },
     {
-      "email": "mao.yu@hsbc.com.hk",
+      "email": "maoyu@hsbc.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "YU Mao"
     },
     {
-      "email": "maoyu@hsbc.com.hk",
+      "email": "myu@hsbc.com",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "YU Mao"
     },
     {
-      "email": "myu@hsbc.com.hk",
-      "kind": "ro_guess",
-      "confidence": "medium",
-      "ro": "YU Mao"
-    },
-    {
-      "email": "info@hsbc.com.hk",
+      "email": "info@hsbc.com",
       "kind": "generic_guess",
       "confidence": "low"
     },
     {
-      "email": "contact@hsbc.com.hk",
+      "email": "contact@hsbc.com",
       "kind": "generic_guess",
       "confidence": "low"
     },
     {
-      "email": "enquiry@hsbc.com.hk",
+      "email": "enquiry@hsbc.com",
       "kind": "generic_guess",
       "confidence": "low"
     }
@@ -86,5 +80,5 @@
       "abstract_detail": null
     }
   ],
-  "hunter_attempted_utc": "2026-11-23T01:36:23.786915+00:00"
+  "hunter_attempted_utc": "2026-11-30T02:54:50.953895+00:00"
 }

@@ -1,0 +1,100 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "Sanyuan Capital Co., Limited",
+  "natural": "Sanyuan Capital",
+  "ceref": "BXR327",
+  "address": "Unit A1, 1/F Eton Building, 288 Des Voeux Road Central, Sheung  Wan, Hong Kong",
+  "ros": [
+    {
+      "name": "LUI Kin Wai",
+      "ceref": "ANM045"
+    },
+    {
+      "name": "WONG Ka Chun",
+      "ceref": "AUU925"
+    }
+  ],
+  "primary_ro": "LUI Kin Wai",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXR327/details?locale=en",
+  "email_subject": "Congratulations on Sanyuan Capital's SFC Type 9 license",
+  "email_body": "Dear Operation and Sanyuan Capital Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on Sanyuan Capital's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "C1-v4-FSCR",
+  "email_body_hash": "46ec4dd523",
+  "email_candidates": [
+    {
+      "email": "info@sanyuan.hk",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-30T02:31:51.411876+00:00"
+    },
+    {
+      "email": "operation@sanyuan.com.hk",
+      "kind": "observed_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "kinwai.lui@sanyuan.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LUI Kin Wai"
+    },
+    {
+      "email": "kinwailui@sanyuan.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LUI Kin Wai"
+    },
+    {
+      "email": "klui@sanyuan.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LUI Kin Wai"
+    },
+    {
+      "email": "kachun.wong@sanyuan.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WONG Ka Chun"
+    },
+    {
+      "email": "kachunwong@sanyuan.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WONG Ka Chun"
+    },
+    {
+      "email": "kwong@sanyuan.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WONG Ka Chun"
+    },
+    {
+      "email": "info@sanyuan.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@sanyuan.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@sanyuan.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "not_found",
+  "hunter_hits": [],
+  "hunter_attempted_utc": "2026-11-30T02:54:50.354431+00:00"
+}

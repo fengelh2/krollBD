@@ -34,6 +34,39 @@
       "confidence": "verified",
       "evidence": "filed with SFC by the firm at licensing",
       "fetched_at_utc": "2026-11-23T01:24:53.601771+00:00"
+    },
+    {
+      "email": "wuichun.tam@cmschina.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "TAM Wui Chun"
+    },
+    {
+      "email": "wuichuntam@cmschina.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "TAM Wui Chun"
+    },
+    {
+      "email": "wtam@cmschina.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "TAM Wui Chun"
+    },
+    {
+      "email": "info@cmschina.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@cmschina.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@cmschina.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
     }
   ],
   "asset_classes": "private_equity,public_equity,public_credit,multi",
@@ -54,5 +87,5 @@
       "abstract_detail": null
     }
   ],
-  "hunter_attempted_utc": "2026-11-23T01:37:27.917641+00:00"
+  "hunter_attempted_utc": "2026-11-30T02:54:51.283982+00:00"
 }

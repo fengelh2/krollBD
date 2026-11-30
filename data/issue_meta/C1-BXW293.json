@@ -1,0 +1,92 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "Infinity Wealth Family Office Company Limited",
+  "natural": "Infinity Wealth Family Office",
+  "ceref": "BXW293",
+  "address": "Suite 1503, Suite 1504, 15/F, Bangkok Bank Building, 28 Des Voeux Road Central, Central, Hong Kong, Hong Kong",
+  "ros": [
+    {
+      "name": "LIN Yu Chi",
+      "ceref": "BFF019"
+    },
+    {
+      "name": "LUK Lai Yee",
+      "ceref": "BBU143"
+    }
+  ],
+  "primary_ro": "LIN Yu Chi",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXW293/details?locale=en",
+  "email_subject": "Congratulations on Infinity Wealth Family Office's SFC Type 9 license",
+  "email_body": "Dear Infinity Wealth Family Office Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on Infinity Wealth Family Office's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "C1-v4-FSCR",
+  "email_body_hash": "6ae6ac004d",
+  "email_candidates": [
+    {
+      "email": "sandy.lin@infinitywealthfo.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-30T02:31:51.412199+00:00"
+    },
+    {
+      "email": "yuchi.lin@infinitywealthfo.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIN Yu Chi"
+    },
+    {
+      "email": "yuchilin@infinitywealthfo.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIN Yu Chi"
+    },
+    {
+      "email": "ylin@infinitywealthfo.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIN Yu Chi"
+    },
+    {
+      "email": "laiyee.luk@infinitywealthfo.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LUK Lai Yee"
+    },
+    {
+      "email": "laiyeeluk@infinitywealthfo.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LUK Lai Yee"
+    },
+    {
+      "email": "lluk@infinitywealthfo.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LUK Lai Yee"
+    },
+    {
+      "email": "info@infinitywealthfo.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@infinitywealthfo.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@infinitywealthfo.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "not_found"
+}

@@ -34,6 +34,28 @@
       "confidence": "verified",
       "evidence": "filed with SFC by the firm at licensing",
       "fetched_at_utc": "2026-11-23T01:24:53.607475+00:00"
+    },
+    {
+      "email": "shiyu.liu@wondint.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIU Shiyu"
+    },
+    {
+      "email": "sliu@wondint.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIU Shiyu"
+    },
+    {
+      "email": "contact@wondint.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@wondint.com",
+      "kind": "generic_guess",
+      "confidence": "low"
     }
   ],
   "asset_classes": "private_equity,public_equity",
@@ -54,5 +76,5 @@
       "abstract_detail": null
     }
   ],
-  "hunter_attempted_utc": "2026-11-23T01:34:35.118689+00:00"
+  "hunter_attempted_utc": "2026-11-30T02:54:50.469411+00:00"
 }

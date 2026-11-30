@@ -1,0 +1,72 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "BNY Mellon Investment Management Hong Kong Limited",
+  "natural": "BNY Mellon",
+  "ceref": "AQI762",
+  "ros": [
+    {
+      "name": "AO IEONG Ka Ian",
+      "ceref": "AZX999"
+    }
+  ],
+  "primary_ro": "AO IEONG Ka Ian",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/AQI762/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at BNY Mellon",
+  "email_body": "Dear Ian,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at BNY Mellon.\n\nFor illiquid managers like yourself, the marks the RO signs off on tend to be the most scrutinised line items on the books — LPs want comfort, auditors want defensibility, and internal-only marks usually invite more questions than they close. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — robust independent valuations across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "R1-v3-PV",
+  "email_body_hash": "f43fe60eaf",
+  "email_candidates": [
+    {
+      "email": "im.hk.compliance@bny.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-11-30T02:31:51.415978+00:00"
+    },
+    {
+      "email": "ieong.ao@bnymellonim.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "AO IEONG Ka Ian"
+    },
+    {
+      "email": "ieongao@bnymellonim.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "AO IEONG Ka Ian"
+    },
+    {
+      "email": "iao@bnymellonim.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "AO IEONG Ka Ian"
+    },
+    {
+      "email": "info@bnymellonim.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@bnymellonim.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@bnymellonim.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "multi",
+  "illiq_likelihood": "medium",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "The Bank of New York Mellon Corporation",
+  "classification_source": "consensus_website_plus",
+  "website_accuracy": "probable",
+  "sfc_filed_website": "www.bnymellonim.com/hk.",
+  "hunter_hits": [],
+  "hunter_attempted_utc": "2026-11-30T02:53:22.719603+00:00"
+}
