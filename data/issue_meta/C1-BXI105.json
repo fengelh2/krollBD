@@ -1,0 +1,126 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "Ally Wealth Management Limited",
+  "natural": "Ally Wealth",
+  "ceref": "BXI105",
+  "address": "Unit 01-06, Room 2732, 27/F, Wing On Center, 111 Connaught Road Central, Sheung Wan, Hong Kong, Hong Kong",
+  "ros": [
+    {
+      "name": "CANT William Charles Bray",
+      "ceref": "BXI110"
+    },
+    {
+      "name": "KERIN Joel Michael",
+      "ceref": "BXI106"
+    }
+  ],
+  "primary_ro": "CANT William Charles Bray",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXI105/details?locale=en",
+  "email_subject": "Congratulations on Ally Wealth's SFC Type 9 license",
+  "email_body": "Dear Ally Wealth Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on Ally Wealth's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "C1-v4-FSCR",
+  "email_body_hash": "371d6b50bf",
+  "email_candidates": [
+    {
+      "email": "joel.kerin@allywealth.com.au",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "KERIN Joel Michael",
+      "score": 95,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 95 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "william.cant@allywealth.com.au",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "CANT William Charles Bray",
+      "score": 95,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 95 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "linda.brown@allywealth.com.au",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-07T02:22:08.350918+00:00"
+    },
+    {
+      "email": "williamcant@allywealth.com.au",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CANT William Charles Bray"
+    },
+    {
+      "email": "wcant@allywealth.com.au",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CANT William Charles Bray"
+    },
+    {
+      "email": "joelmichael.kerin@allywealth.com.au",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "KERIN Joel Michael"
+    },
+    {
+      "email": "joelmichaelkerin@allywealth.com.au",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "KERIN Joel Michael"
+    },
+    {
+      "email": "jkerin@allywealth.com.au",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "KERIN Joel Michael"
+    },
+    {
+      "email": "info@allywealth.com.au",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@allywealth.com.au",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@allywealth.com.au",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "public_equity,public_credit,multi",
+  "illiq_likelihood": "low",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "website",
+  "website_accuracy": "verified",
+  "sfc_filed_website": "https://www.allywealth.com.au",
+  "hunter_hits": [
+    {
+      "email": "william.cant@allywealth.com.au",
+      "score": 95,
+      "ro": "CANT William Charles Bray",
+      "fetched_at_utc": "2026-12-07T02:54:43.148010+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    },
+    {
+      "email": "joel.kerin@allywealth.com.au",
+      "score": 95,
+      "ro": "KERIN Joel Michael",
+      "fetched_at_utc": "2026-12-07T02:54:43.968274+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-12-07T02:54:43.968295+00:00"
+}

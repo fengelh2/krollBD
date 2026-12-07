@@ -1,0 +1,126 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "ARGA Investment Management Hong Kong Private Limited",
+  "natural": "ARGA Investment Management Hong Kong Private",
+  "ceref": "BXN601",
+  "address": "Suite 1301, Level 13, Five Pacific Place, 28 Hennessy Road, Wanchai, Hong Kong",
+  "ros": [
+    {
+      "name": "CHIU Chih Chien",
+      "ceref": "BXN608"
+    },
+    {
+      "name": "GE Haofei",
+      "ceref": "BXN602"
+    }
+  ],
+  "primary_ro": "CHIU Chih Chien",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXN601/details?locale=en",
+  "email_subject": "Congratulations on ARGA Investment Management Hong Kong Private's SFC Type 9 license",
+  "email_body": "Dear ARGA Investment Management Hong Kong Private Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on ARGA Investment Management Hong Kong Private's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "C1-v4-FSCR",
+  "email_body_hash": "d27eaa36ff",
+  "email_candidates": [
+    {
+      "email": "ge@argainvest.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "evidence": "Hunter score 95 + AbstractAPI: quota_exhausted",
+      "fetched_at_utc": "2026-12-07T02:22:08.352398+00:00",
+      "ro": "GE Haofei",
+      "score": 95,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    },
+    {
+      "email": "chiu@argainvest.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "CHIU Chih Chien",
+      "score": 97,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 97 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "chihchien.chiu@argainvest.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CHIU Chih Chien"
+    },
+    {
+      "email": "chihchienchiu@argainvest.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CHIU Chih Chien"
+    },
+    {
+      "email": "cchiu@argainvest.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CHIU Chih Chien"
+    },
+    {
+      "email": "haofei.ge@argainvest.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GE Haofei"
+    },
+    {
+      "email": "haofeige@argainvest.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GE Haofei"
+    },
+    {
+      "email": "hge@argainvest.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GE Haofei"
+    },
+    {
+      "email": "info@argainvest.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@argainvest.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@argainvest.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "public_equity,multi",
+  "illiq_likelihood": "low",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "ARGA Investment Management, LP",
+  "classification_source": "website",
+  "website_accuracy": "verified",
+  "sfc_filed_website": "www.argainvest.com",
+  "hunter_hits": [
+    {
+      "email": "chiu@argainvest.com",
+      "score": 97,
+      "ro": "CHIU Chih Chien",
+      "fetched_at_utc": "2026-12-07T02:54:50.935139+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    },
+    {
+      "email": "ge@argainvest.com",
+      "score": 95,
+      "ro": "GE Haofei",
+      "fetched_at_utc": "2026-12-07T02:54:53.730386+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-12-07T02:54:53.730405+00:00"
+}

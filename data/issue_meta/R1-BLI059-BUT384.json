@@ -1,0 +1,57 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "Hong Kong Huijin Securities Limited",
+  "natural": "Hong Kong Huijin",
+  "ceref": "BLI059",
+  "ros": [
+    {
+      "name": "GUO Jinxia ",
+      "ceref": "BUT384"
+    }
+  ],
+  "primary_ro": "GUO Jinxia ",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BLI059/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at Hong Kong Huijin",
+  "email_body": "Dear Jinxia,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at Hong Kong Huijin.\n\nFor newly appointed ROs like yourself, settling into the role often means getting a clear view of where the firm's compliance posture sits — internal policies, current filings, ongoing SFC engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps SFC-licensed firms with exactly that, scaled to the firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "R1-v3-FSCR",
+  "email_body_hash": "38516e4e37",
+  "email_candidates": [
+    {
+      "email": "jinxiaguo@mncsummit.org.cn",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "GUO Jinxia ",
+      "score": 82,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 82 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "info.capitalbase@gmail.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-07T02:22:08.367404+00:00"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "not_found",
+  "hunter_hits": [
+    {
+      "email": "jinxiaguo@mncsummit.org.cn",
+      "score": 82,
+      "ro": "GUO Jinxia ",
+      "fetched_at_utc": "2026-12-07T02:53:04.654709+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-12-07T02:53:04.654724+00:00"
+}

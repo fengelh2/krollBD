@@ -1,0 +1,90 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "Longprosper Capital Limited",
+  "natural": "Longprosper Capital",
+  "ceref": "BXE958",
+  "address": "Unit 1308A, 13/F, Lippo Sun Plaza 28 Canton Road, Tsim Sha Tsui, Hong Kong",
+  "ros": [
+    {
+      "name": "TAM Ho Yeung",
+      "ceref": "ASZ119"
+    },
+    {
+      "name": "ZHONG Cheng",
+      "ceref": "BSS903"
+    }
+  ],
+  "primary_ro": "TAM Ho Yeung",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXE958/details?locale=en",
+  "email_subject": "Congratulations on Longprosper Capital's SFC Type 9 license",
+  "email_body": "Dear Longprosper Capital Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on Longprosper Capital's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "C1-v4-FSCR",
+  "email_body_hash": "215555ff9c",
+  "email_candidates": [
+    {
+      "email": "info@longprospercapital.com.hk",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-07T02:22:08.350416+00:00"
+    },
+    {
+      "email": "hoyeung.tam@longprospercapital.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "TAM Ho Yeung"
+    },
+    {
+      "email": "hoyeungtam@longprospercapital.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "TAM Ho Yeung"
+    },
+    {
+      "email": "htam@longprospercapital.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "TAM Ho Yeung"
+    },
+    {
+      "email": "cheng.zhong@longprospercapital.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHONG Cheng"
+    },
+    {
+      "email": "chengzhong@longprospercapital.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHONG Cheng"
+    },
+    {
+      "email": "czhong@longprospercapital.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHONG Cheng"
+    },
+    {
+      "email": "contact@longprospercapital.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@longprospercapital.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "not_found",
+  "sfc_filed_website": "www.longprospercapital.com.hk",
+  "hunter_hits": [],
+  "hunter_attempted_utc": "2026-12-07T02:54:12.697916+00:00"
+}

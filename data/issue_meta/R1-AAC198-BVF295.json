@@ -21,12 +21,13 @@
     {
       "email": "oliver.levingston@bofa.com",
       "kind": "hunter_io",
-      "confidence": "hunter_verified",
+      "confidence": "low",
       "ro": "LEVINGSTON Oliver Llewellyn",
       "score": 95,
       "abstract_verdict": "quota_exhausted",
       "abstract_detail": null,
-      "evidence": "Hunter score 95 + AbstractAPI: quota_exhausted"
+      "evidence": "Hunter score 95 + AbstractAPI: quota_exhausted · WARN: SFC has https://www.bankofamerica.com/ on file, this email is at bofa.com",
+      "flag": "hunter_domain_mismatch_with_sfc"
     },
     {
       "email": "apaclicensing@bofa.com",
@@ -51,8 +52,10 @@
       "ro": "LEVINGSTON Oliver Llewellyn",
       "fetched_at_utc": "2026-11-30T02:52:19.220532+00:00",
       "abstract_verdict": "quota_exhausted",
-      "abstract_detail": null
+      "abstract_detail": null,
+      "flag": "domain_mismatch_with_sfc_filed_website",
+      "sfc_filed_website": "https://www.bankofamerica.com/"
     }
   ],
-  "hunter_attempted_utc": "2026-11-30T02:52:19.220542+00:00"
+  "hunter_attempted_utc": "2026-12-07T02:54:54.532862+00:00"
 }

@@ -1,0 +1,89 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "Arta Asset Management Limited",
+  "natural": "Arta",
+  "ceref": "AQW828",
+  "ros": [
+    {
+      "name": "ZHOU Kunfeng",
+      "ceref": "BLR401"
+    }
+  ],
+  "primary_ro": "ZHOU Kunfeng",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/AQW828/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at Arta",
+  "email_body": "Dear Kunfeng,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at Arta.\n\nFor illiquid managers like yourself, the marks the RO signs off on tend to be the most scrutinised line items on the books — LPs want comfort, auditors want defensibility, and internal-only marks usually invite more questions than they close. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — robust independent valuations across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "R1-v3-PV",
+  "email_body_hash": "245788576c",
+  "email_candidates": [
+    {
+      "email": "info.am@artatechfin.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-07T02:22:08.363288+00:00"
+    },
+    {
+      "email": "recruit@artatechfin.com",
+      "kind": "observed_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "ir@artatechfin.com",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "marketing@artatechfin.com",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "kunfeng.zhou@artatechfin.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHOU Kunfeng"
+    },
+    {
+      "email": "kunfengzhou@artatechfin.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHOU Kunfeng"
+    },
+    {
+      "email": "kzhou@artatechfin.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHOU Kunfeng"
+    },
+    {
+      "email": "info@artatechfin.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@artatechfin.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@artatechfin.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "multi",
+  "illiq_likelihood": "medium",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "Arta TechFin Corporation Limited",
+  "classification_source": "website",
+  "website_accuracy": "probable",
+  "hunter_hits": [],
+  "hunter_attempted_utc": "2026-12-07T02:53:38.026383+00:00"
+}

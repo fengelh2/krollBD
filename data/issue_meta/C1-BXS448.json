@@ -1,0 +1,94 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "X Capital Management Limited",
+  "natural": "X Capital",
+  "ceref": "BXS448",
+  "address": "Room 1249, 12/F, China Resources Building, 26 Harbour Road, Wanchai, Hong Kong",
+  "ros": [
+    {
+      "name": "LIN Liyan",
+      "ceref": "BXS451"
+    },
+    {
+      "name": "ZHANG Yi",
+      "ceref": "BXS449"
+    }
+  ],
+  "primary_ro": "LIN Liyan",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXS448/details?locale=en",
+  "email_subject": "Congratulations on X Capital's SFC Type 9 license",
+  "email_body": "Dear Zhangyi and X Capital Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on X Capital's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "C1-v4-FSCR",
+  "email_body_hash": "7b66cad373",
+  "email_candidates": [
+    {
+      "email": "zhangyi@x-capital.hk",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-07T02:22:08.353861+00:00"
+    },
+    {
+      "email": "liyan.lin@x-capital.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIN Liyan"
+    },
+    {
+      "email": "liyanlin@x-capital.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIN Liyan"
+    },
+    {
+      "email": "llin@x-capital.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIN Liyan"
+    },
+    {
+      "email": "yi.zhang@x-capital.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHANG Yi"
+    },
+    {
+      "email": "yizhang@x-capital.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHANG Yi"
+    },
+    {
+      "email": "yzhang@x-capital.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHANG Yi"
+    },
+    {
+      "email": "info@x-capital.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@x-capital.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@x-capital.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "not_found",
+  "hunter_hits": [],
+  "hunter_attempted_utc": "2026-12-07T02:53:45.202365+00:00"
+}

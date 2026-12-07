@@ -1,0 +1,144 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "Simpleway Research and Investment Limited",
+  "natural": "Simpleway Research and",
+  "ceref": "BXK096",
+  "address": "Unit 2106, 21st Floor, New World Tower 1, 16-18 Queen's Road Central, Central, Hong Kong",
+  "ros": [
+    {
+      "name": "JIN XIN",
+      "ceref": "BXK098"
+    },
+    {
+      "name": "XU Nan",
+      "ceref": "AWN527"
+    }
+  ],
+  "primary_ro": "JIN XIN",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXK096/details?locale=en",
+  "email_subject": "Congratulations on Simpleway Research and's SFC Type 9 license",
+  "email_body": "Dear Vip and Simpleway Research and Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on Simpleway Research and's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "C1-v4-FSCR",
+  "email_body_hash": "48298d3cb6",
+  "email_candidates": [
+    {
+      "email": "nan@simplewayrm.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "XU Nan",
+      "score": 84,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 84 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "xin@simplewayrm.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "JIN XIN",
+      "score": 80,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 80 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "ir@simplewayrm.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-07T02:22:08.351416+00:00"
+    },
+    {
+      "email": "vip@simplewayrm.com",
+      "kind": "observed_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "hr@simplewayrm.com",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "xin.jin@simplewayrm.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "JIN XIN"
+    },
+    {
+      "email": "xinjin@simplewayrm.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "JIN XIN"
+    },
+    {
+      "email": "xjin@simplewayrm.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "JIN XIN"
+    },
+    {
+      "email": "nan.xu@simplewayrm.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "XU Nan"
+    },
+    {
+      "email": "nanxu@simplewayrm.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "XU Nan"
+    },
+    {
+      "email": "nxu@simplewayrm.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "XU Nan"
+    },
+    {
+      "email": "info@simplewayrm.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@simplewayrm.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@simplewayrm.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "public_equity",
+  "illiq_likelihood": "low",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "website",
+  "website_accuracy": "probable",
+  "sfc_filed_website": "http://www.simplewayrm.com",
+  "hunter_hits": [
+    {
+      "email": "xin@simplewayrm.com",
+      "score": 80,
+      "ro": "JIN XIN",
+      "fetched_at_utc": "2026-12-07T02:53:53.444187+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    },
+    {
+      "email": "nan@simplewayrm.com",
+      "score": 84,
+      "ro": "XU Nan",
+      "fetched_at_utc": "2026-12-07T02:53:54.286155+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-12-07T02:53:54.286176+00:00"
+}

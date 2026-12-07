@@ -1,0 +1,171 @@
+{
+  "type": "C5",
+  "type_label": "Rebrand / name change",
+  "firm": "EASTMONEY INTERNATIONAL SECURITIES LIMITED",
+  "old_firm": "Hafoo Securities Limited",
+  "natural": "Eastmoney International",
+  "ceref": "ATR761",
+  "ros": [
+    {
+      "name": "GE Lei",
+      "ceref": "BOU627"
+    },
+    {
+      "name": "LIU Chin Chung",
+      "ceref": "BQN517"
+    },
+    {
+      "name": "POON Ho Leung",
+      "ceref": "AAK420"
+    }
+  ],
+  "primary_ro": "GE Lei",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/ATR761/details?locale=en",
+  "email_subject": "Eastmoney International — note on the recent rebrand",
+  "email_body": "Dear Hkcompliance and Eastmoney International Management,\n\nThis is Felix from Kroll in Hong Kong. The SFC public register shows that Hafoo has been renamed to Eastmoney International.\n\nRebrands often accompany broader changes — a new sponsor, a strategy refresh, or an organisational reshape — and these moments are often a natural time to revisit fund-level valuation policies and the operating arrangements behind them.\n\nKroll's Portfolio Valuation team works with SFC-regulated managers across Hong Kong on independent fair-value opinions for private equity and credit positions, and our adjacent FSCR colleagues support governance and regulatory engagement. Happy to set up an informal call if any of this would be useful as you transition.\n\nKind regards,\nFelix Engelhardt\n",
+  "variant_id": "C5-v2",
+  "email_body_hash": "15e78520c0",
+  "email_candidates": [
+    {
+      "email": "leung@hafoo.com.hk",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "POON Ho Leung",
+      "score": 78,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 78 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "chin-chung@hafoo.com.hk",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "LIU Chin Chung",
+      "score": 57,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 57 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "lei@hafoo.com.hk",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "GE Lei",
+      "score": 74,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 74 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "hkcompliance@eastmoney.cn",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-07T02:22:08.356723+00:00"
+    },
+    {
+      "email": "lei.ge@eastmoney.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GE Lei"
+    },
+    {
+      "email": "leige@eastmoney.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GE Lei"
+    },
+    {
+      "email": "lge@eastmoney.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GE Lei"
+    },
+    {
+      "email": "chinchung.liu@eastmoney.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIU Chin Chung"
+    },
+    {
+      "email": "chinchungliu@eastmoney.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIU Chin Chung"
+    },
+    {
+      "email": "cliu@eastmoney.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIU Chin Chung"
+    },
+    {
+      "email": "holeung.poon@eastmoney.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "POON Ho Leung"
+    },
+    {
+      "email": "holeungpoon@eastmoney.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "POON Ho Leung"
+    },
+    {
+      "email": "hpoon@eastmoney.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "POON Ho Leung"
+    },
+    {
+      "email": "info@eastmoney.cn",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@eastmoney.cn",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@eastmoney.cn",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "public_equity",
+  "illiq_likelihood": "low",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "East Money Information Co., Ltd.",
+  "classification_source": "website",
+  "website_accuracy": "verified",
+  "sfc_filed_website": "www.hafoo.com.hk",
+  "hunter_hits": [
+    {
+      "email": "lei@hafoo.com.hk",
+      "score": 74,
+      "ro": "GE Lei",
+      "fetched_at_utc": "2026-12-07T02:53:38.933686+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    },
+    {
+      "email": "chin-chung@hafoo.com.hk",
+      "score": 57,
+      "ro": "LIU Chin Chung",
+      "fetched_at_utc": "2026-12-07T02:53:39.973979+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    },
+    {
+      "email": "leung@hafoo.com.hk",
+      "score": 78,
+      "ro": "POON Ho Leung",
+      "fetched_at_utc": "2026-12-07T02:53:40.894774+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-12-07T02:53:40.894795+00:00"
+}

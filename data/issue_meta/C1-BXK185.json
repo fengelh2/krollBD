@@ -1,0 +1,114 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "Zhonghe Capital Limited",
+  "natural": "Zhonghe Capital",
+  "ceref": "BXK185",
+  "address": "Unit 402 4/F Ruttonjee Centre, Dina House, 3-11 Duddell Street, Central, Hong Kong",
+  "ros": [
+    {
+      "name": "SHI Kedi",
+      "ceref": "BXK192"
+    },
+    {
+      "name": "ZHANG Xujing",
+      "ceref": "BXK186"
+    },
+    {
+      "name": "ZHU Xiaolong",
+      "ceref": "BXK193"
+    }
+  ],
+  "primary_ro": "SHI Kedi",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXK185/details?locale=en",
+  "email_subject": "Congratulations on Zhonghe Capital's SFC Type 9 license",
+  "email_body": "Dear Zhangjt and Zhonghe Capital Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on Zhonghe Capital's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "C1-v4-FSCR",
+  "email_body_hash": "b373159841",
+  "email_candidates": [
+    {
+      "email": "zhangjt@zhonghecapital.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-07T02:22:08.351901+00:00"
+    },
+    {
+      "email": "kedi.shi@zhonghecapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "SHI Kedi"
+    },
+    {
+      "email": "kedishi@zhonghecapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "SHI Kedi"
+    },
+    {
+      "email": "kshi@zhonghecapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "SHI Kedi"
+    },
+    {
+      "email": "xujing.zhang@zhonghecapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHANG Xujing"
+    },
+    {
+      "email": "xujingzhang@zhonghecapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHANG Xujing"
+    },
+    {
+      "email": "xzhang@zhonghecapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHANG Xujing"
+    },
+    {
+      "email": "xiaolong.zhu@zhonghecapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHU Xiaolong"
+    },
+    {
+      "email": "xiaolongzhu@zhonghecapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHU Xiaolong"
+    },
+    {
+      "email": "xzhu@zhonghecapital.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "ZHU Xiaolong"
+    },
+    {
+      "email": "info@zhonghecapital.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@zhonghecapital.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@zhonghecapital.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "not_found"
+}
