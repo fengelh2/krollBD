@@ -1,0 +1,72 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "Wocom Securities Limited",
+  "natural": "Wocom",
+  "ceref": "AAC230",
+  "ros": [
+    {
+      "name": "WONG Hong Fu",
+      "ceref": "ACP165"
+    }
+  ],
+  "primary_ro": "WONG Hong Fu",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/AAC230/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at Wocom",
+  "email_body": "Dear Hong Fu,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at Wocom.\n\nFor newly appointed ROs like yourself, settling into the role often means getting a clear view of where the firm's compliance posture sits — internal policies, current filings, ongoing SFC engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps SFC-licensed firms with exactly that, scaled to the firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "R1-v3-FSCR",
+  "email_body_hash": "d1e0ab3497",
+  "email_candidates": [
+    {
+      "email": "wocom@wocom.com.hk",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-14T09:27:48.394377+00:00"
+    },
+    {
+      "email": "hongfu.wong@wocom.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WONG Hong Fu"
+    },
+    {
+      "email": "hongfuwong@wocom.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WONG Hong Fu"
+    },
+    {
+      "email": "hwong@wocom.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WONG Hong Fu"
+    },
+    {
+      "email": "info@wocom.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@wocom.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@wocom.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "public_equity",
+  "illiq_likelihood": "low",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "Wing On Group",
+  "classification_source": "website",
+  "website_accuracy": "verified",
+  "sfc_filed_website": "www.wocom.com.hk",
+  "hunter_hits": [],
+  "hunter_attempted_utc": "2026-12-14T09:59:19.050847+00:00"
+}

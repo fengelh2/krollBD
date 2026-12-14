@@ -1,0 +1,41 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "Hexin Asset Management Limited",
+  "natural": "Hexin",
+  "ceref": "BXO241",
+  "address": "Unit 1006C, 10/F, Tower 6, China Hong Kong City, 33 Canton Road, Tsim Sha Tsui,  Kowloon, Hong Kong",
+  "ros": [
+    {
+      "name": "TSANG Chun Man",
+      "ceref": "AMU470"
+    },
+    {
+      "name": "TSANG Kai Cheuk",
+      "ceref": "BJQ826"
+    }
+  ],
+  "primary_ro": "TSANG Chun Man",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXO241/details?locale=en",
+  "email_subject": "Congratulations on Hexin's SFC Type 9 license",
+  "email_body": "Dear Hexinam and Hexin Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on Hexin's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "C1-v4-FSCR",
+  "email_body_hash": "8faa565bb7",
+  "email_candidates": [
+    {
+      "email": "hexinam@outlook.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-14T09:27:48.388131+00:00"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "not_found"
+}

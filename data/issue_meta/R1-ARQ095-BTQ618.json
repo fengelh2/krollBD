@@ -1,0 +1,91 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "AlphaGold Investment Management Limited",
+  "natural": "AlphaGold",
+  "ceref": "ARQ095",
+  "ros": [
+    {
+      "name": "GUAN Yongbin",
+      "ceref": "BTQ618"
+    }
+  ],
+  "primary_ro": "GUAN Yongbin",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/ARQ095/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at AlphaGold",
+  "email_body": "Dear Yongbin,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at AlphaGold.\n\nFor newly appointed ROs like yourself, settling into the role often means getting a clear view of where the firm's compliance posture sits — internal policies, current filings, ongoing SFC engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps SFC-licensed firms with exactly that, scaled to the firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "R1-v3-FSCR",
+  "email_body_hash": "d072625f37",
+  "email_candidates": [
+    {
+      "email": "yongbin@goldenhen.com.hk",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "GUAN Yongbin",
+      "score": 78,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 78 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "natalie@matterhorninvestment.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-14T09:27:48.401592+00:00"
+    },
+    {
+      "email": "info@goldenhen.com.hk",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "yongbin.guan@goldenhen.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GUAN Yongbin"
+    },
+    {
+      "email": "yongbinguan@goldenhen.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GUAN Yongbin"
+    },
+    {
+      "email": "yguan@goldenhen.com.hk",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GUAN Yongbin"
+    },
+    {
+      "email": "contact@goldenhen.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@goldenhen.com.hk",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "public_equity,public_credit,unknown",
+  "illiq_likelihood": "low",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "website",
+  "website_accuracy": "probable",
+  "hunter_hits": [
+    {
+      "email": "yongbin@goldenhen.com.hk",
+      "score": 78,
+      "ro": "GUAN Yongbin",
+      "fetched_at_utc": "2026-12-14T10:02:44.051097+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-12-14T10:02:44.051111+00:00"
+}

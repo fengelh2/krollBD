@@ -34,6 +34,33 @@
       "confidence": "verified",
       "evidence": "filed with SFC by the firm at licensing",
       "fetched_at_utc": "2026-12-07T02:22:08.367404+00:00"
+    },
+    {
+      "email": "jinxia.guo@mncsummit.org.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GUO Jinxia "
+    },
+    {
+      "email": "jguo@mncsummit.org.cn",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "GUO Jinxia "
+    },
+    {
+      "email": "info@mncsummit.org.cn",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@mncsummit.org.cn",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@mncsummit.org.cn",
+      "kind": "generic_guess",
+      "confidence": "low"
     }
   ],
   "asset_classes": "unknown",
@@ -53,5 +80,5 @@
       "abstract_detail": null
     }
   ],
-  "hunter_attempted_utc": "2026-12-07T02:53:04.654724+00:00"
+  "hunter_attempted_utc": "2026-12-14T10:03:13.412099+00:00"
 }

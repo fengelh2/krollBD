@@ -1,0 +1,97 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "DL Family Office (HK) Limited",
+  "natural": "DL Family Office",
+  "ceref": "BFJ987",
+  "ros": [
+    {
+      "name": "LAU Ching Long",
+      "ceref": "APH352"
+    }
+  ],
+  "primary_ro": "LAU Ching Long",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BFJ987/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at DL Family Office",
+  "email_body": "Dear Ching Long,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at DL Family Office.\n\nFor illiquid managers like yourself, the marks the RO signs off on tend to be the most scrutinised line items on the books — LPs want comfort, auditors want defensibility, and internal-only marks usually invite more questions than they close. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — robust independent valuations across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "R1-v3-PV",
+  "email_body_hash": "0eb10eb2be",
+  "email_candidates": [
+    {
+      "email": "ching-longlau@dl-holdings.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "LAU Ching Long",
+      "score": 81,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 81 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "ops@dl-family.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-14T09:27:48.403267+00:00"
+    },
+    {
+      "email": "info@dl-holdings.com",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "chinglong.lau@dl-family.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LAU Ching Long"
+    },
+    {
+      "email": "chinglonglau@dl-family.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LAU Ching Long"
+    },
+    {
+      "email": "clau@dl-family.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LAU Ching Long"
+    },
+    {
+      "email": "info@dl-family.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@dl-family.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@dl-family.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "public_equity,public_credit,private_equity,multi",
+  "illiq_likelihood": "medium",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "DL Holdings Group",
+  "classification_source": "website",
+  "website_accuracy": "verified",
+  "sfc_filed_website": "https://www.dl-holdings.com/en/our-services-dlfo",
+  "hunter_hits": [
+    {
+      "email": "ching-longlau@dl-holdings.com",
+      "score": 81,
+      "ro": "LAU Ching Long",
+      "fetched_at_utc": "2026-12-14T10:01:49.269255+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-12-14T10:01:49.269269+00:00"
+}

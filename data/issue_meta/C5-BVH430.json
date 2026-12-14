@@ -1,0 +1,43 @@
+{
+  "type": "C5",
+  "type_label": "Rebrand / name change",
+  "firm": "MAPLE ARCH FINTECH GROUP LIMITED",
+  "old_firm": "Times Capital Limited",
+  "natural": "Maple Arch Fintech",
+  "ceref": "BVH430",
+  "ros": [
+    {
+      "name": "CHAN Hong Ming, Frank",
+      "ceref": "AJG444"
+    },
+    {
+      "name": "TONG Tsz Wai",
+      "ceref": "AUT494"
+    }
+  ],
+  "primary_ro": "CHAN Hong Ming, Frank",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BVH430/details?locale=en",
+  "email_subject": "Maple Arch Fintech — note on the recent rebrand",
+  "email_body": "Dear Maple Arch Fintech Management,\n\nThis is Felix from Kroll in Hong Kong. The SFC public register shows that Times Capital has been renamed to Maple Arch Fintech.\n\nRebrands often accompany broader changes — a new sponsor, a strategy refresh, or an organisational reshape — and these moments are often a natural time to revisit fund-level valuation policies and the operating arrangements behind them.\n\nKroll's Portfolio Valuation team works with SFC-regulated managers across Hong Kong on independent fair-value opinions for private equity and credit positions, and our adjacent FSCR colleagues support governance and regulatory engagement. Happy to set up an informal call if any of this would be useful as you transition.\n\nKind regards,\nFelix Engelhardt\n",
+  "variant_id": "C5-v2",
+  "email_body_hash": "99dd5e7a92",
+  "email_candidates": [
+    {
+      "email": "office@timescapitallimited.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-14T09:27:48.392306+00:00"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "not_found",
+  "sfc_filed_website": "timescapitallimited.com",
+  "hunter_hits": [],
+  "hunter_attempted_utc": "2026-12-14T10:02:59.688481+00:00"
+}

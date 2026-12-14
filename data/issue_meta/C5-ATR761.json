@@ -22,9 +22,9 @@
   "primary_ro": "GE Lei",
   "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/ATR761/details?locale=en",
   "email_subject": "Eastmoney International — note on the recent rebrand",
-  "email_body": "Dear Hkcompliance and Eastmoney International Management,\n\nThis is Felix from Kroll in Hong Kong. The SFC public register shows that Hafoo has been renamed to Eastmoney International.\n\nRebrands often accompany broader changes — a new sponsor, a strategy refresh, or an organisational reshape — and these moments are often a natural time to revisit fund-level valuation policies and the operating arrangements behind them.\n\nKroll's Portfolio Valuation team works with SFC-regulated managers across Hong Kong on independent fair-value opinions for private equity and credit positions, and our adjacent FSCR colleagues support governance and regulatory engagement. Happy to set up an informal call if any of this would be useful as you transition.\n\nKind regards,\nFelix Engelhardt\n",
+  "email_body": "Dear Ho Leung and Eastmoney International Management,\n\nThis is Felix from Kroll in Hong Kong. The SFC public register shows that Hafoo has been renamed to Eastmoney International.\n\nRebrands often accompany broader changes — a new sponsor, a strategy refresh, or an organisational reshape — and these moments are often a natural time to revisit fund-level valuation policies and the operating arrangements behind them.\n\nKroll's Portfolio Valuation team works with SFC-regulated managers across Hong Kong on independent fair-value opinions for private equity and credit positions, and our adjacent FSCR colleagues support governance and regulatory engagement. Happy to set up an informal call if any of this would be useful as you transition.\n\nKind regards,\nFelix Engelhardt\n",
   "variant_id": "C5-v2",
-  "email_body_hash": "15e78520c0",
+  "email_body_hash": "b14a3aafd6",
   "email_candidates": [
     {
       "email": "leung@hafoo.com.hk",
@@ -64,71 +64,71 @@
       "fetched_at_utc": "2026-12-07T02:22:08.356723+00:00"
     },
     {
-      "email": "lei.ge@eastmoney.cn",
+      "email": "lei.ge@hafoo.com.hk",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "GE Lei"
     },
     {
-      "email": "leige@eastmoney.cn",
+      "email": "leige@hafoo.com.hk",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "GE Lei"
     },
     {
-      "email": "lge@eastmoney.cn",
+      "email": "lge@hafoo.com.hk",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "GE Lei"
     },
     {
-      "email": "chinchung.liu@eastmoney.cn",
+      "email": "chinchung.liu@hafoo.com.hk",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "LIU Chin Chung"
     },
     {
-      "email": "chinchungliu@eastmoney.cn",
+      "email": "chinchungliu@hafoo.com.hk",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "LIU Chin Chung"
     },
     {
-      "email": "cliu@eastmoney.cn",
+      "email": "cliu@hafoo.com.hk",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "LIU Chin Chung"
     },
     {
-      "email": "holeung.poon@eastmoney.cn",
+      "email": "holeung.poon@hafoo.com.hk",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "POON Ho Leung"
     },
     {
-      "email": "holeungpoon@eastmoney.cn",
+      "email": "holeungpoon@hafoo.com.hk",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "POON Ho Leung"
     },
     {
-      "email": "hpoon@eastmoney.cn",
+      "email": "hpoon@hafoo.com.hk",
       "kind": "ro_guess",
       "confidence": "medium",
       "ro": "POON Ho Leung"
     },
     {
-      "email": "info@eastmoney.cn",
+      "email": "info@hafoo.com.hk",
       "kind": "generic_guess",
       "confidence": "low"
     },
     {
-      "email": "contact@eastmoney.cn",
+      "email": "contact@hafoo.com.hk",
       "kind": "generic_guess",
       "confidence": "low"
     },
     {
-      "email": "enquiry@eastmoney.cn",
+      "email": "enquiry@hafoo.com.hk",
       "kind": "generic_guess",
       "confidence": "low"
     }
@@ -167,5 +167,5 @@
       "abstract_detail": null
     }
   ],
-  "hunter_attempted_utc": "2026-12-07T02:53:40.894795+00:00"
+  "hunter_attempted_utc": "2026-12-14T10:03:14.710400+00:00"
 }

@@ -1,0 +1,92 @@
+{
+  "type": "C1",
+  "type_label": "New Type 9 corp",
+  "firm": "AW3 Asset Management Limited",
+  "natural": "AW3",
+  "ceref": "BXQ190",
+  "address": "2305, The Galleria, 9 Queen's Road, Central, Hong Kong, Hong Kong",
+  "ros": [
+    {
+      "name": "CHOW Chun Kit",
+      "ceref": "ALI715"
+    },
+    {
+      "name": "YU Qiyao",
+      "ceref": "BGM836"
+    }
+  ],
+  "primary_ro": "CHOW Chun Kit",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BXQ190/details?locale=en",
+  "email_subject": "Congratulations on AW3's SFC Type 9 license",
+  "email_body": "Dear AW3 Management,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on AW3's recent Type 9 licensing with the SFC.\n\nAs newly licensed managers like yourself establish and scale operations, we often see a need for practical support around compliance, governance, and regulatory engagement. Kroll's Financial Services, Compliance and Regulation (FSCR) team here in Hong Kong helps with exactly that, scaled to your firm's size and stage.\n\nIf it would be useful, happy to put you in touch with my FSCR colleagues. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "FSCR",
+  "variant_id": "C1-v4-FSCR",
+  "email_body_hash": "49aa5f78d9",
+  "email_candidates": [
+    {
+      "email": "admin@aw3c.co",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-14T09:27:48.388881+00:00"
+    },
+    {
+      "email": "chunkit.chow@aw3c.co",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CHOW Chun Kit"
+    },
+    {
+      "email": "chunkitchow@aw3c.co",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CHOW Chun Kit"
+    },
+    {
+      "email": "cchow@aw3c.co",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "CHOW Chun Kit"
+    },
+    {
+      "email": "qiyao.yu@aw3c.co",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "YU Qiyao"
+    },
+    {
+      "email": "qiyaoyu@aw3c.co",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "YU Qiyao"
+    },
+    {
+      "email": "qyu@aw3c.co",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "YU Qiyao"
+    },
+    {
+      "email": "info@aw3c.co",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@aw3c.co",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@aw3c.co",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "unknown",
+  "illiq_likelihood": "unknown",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "none",
+  "website_accuracy": "not_found"
+}

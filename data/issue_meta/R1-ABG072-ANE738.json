@@ -1,0 +1,85 @@
+{
+  "type": "R1",
+  "type_label": "New RO appointed",
+  "firm": "Welkin Links Asset Management Limited",
+  "natural": "Welkin Links",
+  "ceref": "ABG072",
+  "ros": [
+    {
+      "name": "LAM Man Fong, Virginia",
+      "ceref": "ANE738"
+    }
+  ],
+  "primary_ro": "LAM Man Fong, Virginia",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/ABG072/details?locale=en",
+  "email_subject": "Congratulations on your RO appointment at Welkin Links",
+  "email_body": "Dear Virginia,\n\nThis is Felix from Kroll in Hong Kong. I am reaching out to congratulate you on your recent appointment as Responsible Officer at Welkin Links.\n\nFor illiquid managers like yourself, the marks the RO signs off on tend to be the most scrutinised line items on the books — LPs want comfort, auditors want defensibility, and internal-only marks usually invite more questions than they close. Kroll's Portfolio Valuation team here in Hong Kong helps with exactly that — robust independent valuations across private equity, private credit, and other illiquid strategies.\n\nIf a quick chat would be useful — now, or down the line — happy to set one up. If not, please feel free to disregard this note.\n\nKind Regards,\nFelix\n",
+  "bd_lane": "PV",
+  "variant_id": "R1-v3-PV",
+  "email_body_hash": "b7421dc926",
+  "email_candidates": [
+    {
+      "email": "virginia.lam@welkinlinks.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "LAM Man Fong, Virginia",
+      "score": 72,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 72 + AbstractAPI: quota_exhausted"
+    },
+    {
+      "email": "joanne.wong@welkinlinks.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-14T09:27:48.397384+00:00"
+    },
+    {
+      "email": "info@welkinlinks.com",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "virginialam@welkinlinks.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LAM Man Fong, Virginia"
+    },
+    {
+      "email": "vlam@welkinlinks.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LAM Man Fong, Virginia"
+    },
+    {
+      "email": "contact@welkinlinks.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "enquiry@welkinlinks.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "private_equity,private_credit,real_assets,multi",
+  "illiq_likelihood": "high",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "website",
+  "website_accuracy": "verified",
+  "hunter_hits": [
+    {
+      "email": "virginia.lam@welkinlinks.com",
+      "score": 72,
+      "ro": "LAM Man Fong, Virginia",
+      "fetched_at_utc": "2026-12-14T09:59:08.258029+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-12-14T09:59:08.258047+00:00"
+}

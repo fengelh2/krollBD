@@ -21,12 +21,13 @@
     {
       "email": "ken.fujii@ovatacap.com",
       "kind": "hunter_io",
-      "confidence": "hunter_verified",
+      "confidence": "low",
       "ro": "FUJII Ken",
       "score": 96,
       "abstract_verdict": "quota_exhausted",
       "abstract_detail": null,
-      "evidence": "Hunter score 96 + AbstractAPI: quota_exhausted"
+      "evidence": "Hunter score 96 + AbstractAPI: quota_exhausted · WARN: SFC has www.ovatacapital.com on file, this email is at ovatacap.com",
+      "flag": "hunter_domain_mismatch_with_sfc"
     },
     {
       "email": "james.chen@ovatacap.com",
@@ -84,8 +85,10 @@
       "ro": "FUJII Ken",
       "fetched_at_utc": "2026-12-07T02:52:32.003961+00:00",
       "abstract_verdict": "quota_exhausted",
-      "abstract_detail": null
+      "abstract_detail": null,
+      "flag": "domain_mismatch_with_sfc_filed_website",
+      "sfc_filed_website": "www.ovatacapital.com"
     }
   ],
-  "hunter_attempted_utc": "2026-12-07T02:52:32.003981+00:00"
+  "hunter_attempted_utc": "2026-12-14T10:03:13.123361+00:00"
 }

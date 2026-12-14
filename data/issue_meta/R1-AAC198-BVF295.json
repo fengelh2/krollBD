@@ -26,7 +26,7 @@
       "score": 95,
       "abstract_verdict": "quota_exhausted",
       "abstract_detail": null,
-      "evidence": "Hunter score 95 + AbstractAPI: quota_exhausted · WARN: SFC has https://www.bankofamerica.com/ on file, this email is at bofa.com",
+      "evidence": "Hunter score 95 + AbstractAPI: quota_exhausted · WARN: SFC has https://www.bankofamerica.com/ on file, this email is at bofa.com · WARN: SFC has https://www.bankofamerica.com/ on file, this email is at bofa.com",
       "flag": "hunter_domain_mismatch_with_sfc"
     },
     {
@@ -57,5 +57,5 @@
       "sfc_filed_website": "https://www.bankofamerica.com/"
     }
   ],
-  "hunter_attempted_utc": "2026-12-07T02:54:54.532862+00:00"
+  "hunter_attempted_utc": "2026-12-14T10:03:16.171205+00:00"
 }

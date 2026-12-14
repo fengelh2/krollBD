@@ -5836,8 +5836,8 @@
     "confidence": "none",
     "verification_status": "no_match",
     "source": "hunter.io",
-    "fetched_at_utc": "2026-09-28T02:00:36+00:00",
-    "quota_remaining_when_fetched": 22
+    "fetched_at_utc": "2026-12-14T10:02:51+00:00",
+    "quota_remaining_when_fetched": 36
   },
   "prudenceinv.com|liye|chen": {
     "status": "no_match",
@@ -9998,5 +9998,425 @@
     "source": "hunter.io",
     "fetched_at_utc": "2026-12-07T02:54:53+00:00",
     "quota_remaining_when_fetched": 33
+  },
+  "winwingroup.com.hk|yuen yi|fan": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T09:59:07+00:00",
+    "quota_remaining_when_fetched": 50
+  },
+  "welkinlinks.com|virginia|lam": {
+    "status": "ok",
+    "email": "virginia.lam@welkinlinks.com",
+    "score": 72,
+    "confidence": "medium",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T09:59:07+00:00",
+    "quota_remaining_when_fetched": 50
+  },
+  "wocom.com.hk|hong fu|wong": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T09:59:19+00:00",
+    "quota_remaining_when_fetched": 49
+  },
+  "ucap.com.hk|charles|chui": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T09:59:29+00:00",
+    "quota_remaining_when_fetched": 49
+  },
+  "turiyacap.com|tong|wu": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T09:59:37+00:00",
+    "quota_remaining_when_fetched": 49
+  },
+  "china-silver.com.hk|ping sun|li": {
+    "status": "ok",
+    "email": "ping-sun@china-silver.com.hk",
+    "score": 53,
+    "confidence": "low",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T09:59:41+00:00",
+    "quota_remaining_when_fetched": 49
+  },
+  "swsc.hk|mengyu|zhu": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T09:59:48+00:00",
+    "quota_remaining_when_fetched": 48
+  },
+  "oceancrestfo.com|ho yin|lau": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T09:59:59+00:00",
+    "quota_remaining_when_fetched": 48
+  },
+  "mizuhogroup.com|samuel|lau": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:00:09+00:00",
+    "quota_remaining_when_fetched": 48
+  },
+  "morganstanley.com|youssef|ajdir": {
+    "status": "ok",
+    "email": "youssef.ajdir@morganstanley.com",
+    "score": 95,
+    "confidence": "high",
+    "verification_status": "valid",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:00:18+00:00",
+    "quota_remaining_when_fetched": 48
+  },
+  "lunamarecapital.com|lin|wang": {
+    "status": "ok",
+    "email": "lin.wang@lunamarecapital.com",
+    "score": 97,
+    "confidence": "high",
+    "verification_status": "valid",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:00:23+00:00",
+    "quota_remaining_when_fetched": 47
+  },
+  "infinicapital.com|cheuk ki|yeung": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:00:34+00:00",
+    "quota_remaining_when_fetched": 46
+  },
+  "hope.com|chun kit|cheung": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:00:35+00:00",
+    "quota_remaining_when_fetched": 46
+  },
+  "htsc.com.hk|xiao|shang": {
+    "status": "ok",
+    "email": "shangxiao@htsc.com",
+    "score": 96,
+    "confidence": "high",
+    "verification_status": "valid",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:00:43+00:00",
+    "quota_remaining_when_fetched": 46
+  },
+  "htisec.com|wei|wei": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:00:54+00:00",
+    "quota_remaining_when_fetched": 45
+  },
+  "cr.gov.hk|liebin|zou": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:01:04+00:00",
+    "quota_remaining_when_fetched": 45
+  },
+  "glory.com|bing|li": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:01:15+00:00",
+    "quota_remaining_when_fetched": 45
+  },
+  "guosen.com.hk|xiaolin|qiu": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:01:25+00:00",
+    "quota_remaining_when_fetched": 45
+  },
+  "gysechk.com|li|dong": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:01:36+00:00",
+    "quota_remaining_when_fetched": 45
+  },
+  "rhineamc.com|laurence|ng": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:01:43+00:00",
+    "quota_remaining_when_fetched": 45
+  },
+  "ddassetmanagement.com|yi|chen": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:01:43+00:00",
+    "quota_remaining_when_fetched": 45
+  },
+  "dl-holdings.com|ching long|lau": {
+    "status": "ok",
+    "email": "ching-longlau@dl-holdings.com",
+    "score": 81,
+    "confidence": "medium",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:01:48+00:00",
+    "quota_remaining_when_fetched": 45
+  },
+  "daokousec.com|wa|chau": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:01:59+00:00",
+    "quota_remaining_when_fetched": 44
+  },
+  "chiefgroup.com.hk|lap chun|chan": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:10+00:00",
+    "quota_remaining_when_fetched": 44
+  },
+  "cjsc.com.hk|wei|jiang": {
+    "status": "ok",
+    "email": "weijiang@cjsc.com.hk",
+    "score": 81,
+    "confidence": "medium",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:11+00:00",
+    "quota_remaining_when_fetched": 44
+  },
+  "chiefgroup.com.hk|yibiao|feng": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:22+00:00",
+    "quota_remaining_when_fetched": 43
+  },
+  "cicc.com.cn|hanwen|hu": {
+    "status": "ok",
+    "email": "hanwen.hu@cicc.com.cn",
+    "score": 80,
+    "confidence": "medium",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:23+00:00",
+    "quota_remaining_when_fetched": 43
+  },
+  "clsa.com|ki cheong|lai": {
+    "status": "ok",
+    "email": "cheong.lai@clsa.com",
+    "score": 82,
+    "confidence": "medium",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:24+00:00",
+    "quota_remaining_when_fetched": 42
+  },
+  "citigroup.com|wei|mao": {
+    "status": "ok",
+    "email": "wei.mao@citigroup.com",
+    "score": 78,
+    "confidence": "medium",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:25+00:00",
+    "quota_remaining_when_fetched": 41
+  },
+  "citigroup.com|santosh|dwivedi": {
+    "status": "ok",
+    "email": "santosh.dwivedi@citigroup.com",
+    "score": 78,
+    "confidence": "medium",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:26+00:00",
+    "quota_remaining_when_fetched": 40
+  },
+  "hkbrightstar.com|changsheng|huang": {
+    "status": "ok",
+    "email": "changsheng@hkbrightstar.com",
+    "score": 95,
+    "confidence": "high",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:31+00:00",
+    "quota_remaining_when_fetched": 39
+  },
+  "bsgroup.com.hk|yang|yu": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:38+00:00",
+    "quota_remaining_when_fetched": 38
+  },
+  "goldenhen.com.hk|yongbin|guan": {
+    "status": "ok",
+    "email": "yongbin@goldenhen.com.hk",
+    "score": 78,
+    "confidence": "medium",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:43+00:00",
+    "quota_remaining_when_fetched": 38
+  },
+  "tsesecurities.com|chi yuet|hui": {
+    "status": "ok",
+    "email": "chi@tsesecurities.com",
+    "score": 78,
+    "confidence": "medium",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:50+00:00",
+    "quota_remaining_when_fetched": 37
+  },
+  "pacific-alpha.com|yin|lin": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:52+00:00",
+    "quota_remaining_when_fetched": 36
+  },
+  "pacific-alpha.com|xinbo|wang": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:52+00:00",
+    "quota_remaining_when_fetched": 36
+  },
+  "pacific-alpha.com|jin|wei": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:53+00:00",
+    "quota_remaining_when_fetched": 36
+  },
+  "timescapitallimited.com|frank|chan": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:56+00:00",
+    "quota_remaining_when_fetched": 36
+  },
+  "timescapitallimited.com|tsz wai|tong": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:02:59+00:00",
+    "quota_remaining_when_fetched": 36
+  },
+  "valere.com|feng|liu": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:03:07+00:00",
+    "quota_remaining_when_fetched": 36
+  },
+  "valere.com|tianqi|yun": {
+    "status": "no_match",
+    "email": null,
+    "score": null,
+    "confidence": "none",
+    "verification_status": "no_match",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:03:12+00:00",
+    "quota_remaining_when_fetched": 36
+  },
+  "hkbrightstar.com|tianyu|wang": {
+    "status": "ok",
+    "email": "tianyu@hkbrightstar.com",
+    "score": 74,
+    "confidence": "medium",
+    "verification_status": "accept_all",
+    "source": "hunter.io",
+    "fetched_at_utc": "2026-12-14T10:03:14+00:00",
+    "quota_remaining_when_fetched": 36
   }
 }

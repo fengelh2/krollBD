@@ -1,0 +1,139 @@
+{
+  "type": "C5",
+  "type_label": "Rebrand / name change",
+  "firm": "Syntropic Capital Management Limited",
+  "old_firm": "Pacific Alpha Securities Limited",
+  "natural": "Syntropic Capital",
+  "ceref": "BHR807",
+  "ros": [
+    {
+      "name": "FAN Lujing",
+      "ceref": "BVG794"
+    },
+    {
+      "name": "LIN Yin",
+      "ceref": "BEE972"
+    },
+    {
+      "name": "WANG Xinbo",
+      "ceref": "BHT653"
+    },
+    {
+      "name": "WEI Jin",
+      "ceref": "BTF520"
+    }
+  ],
+  "primary_ro": "FAN Lujing",
+  "sfc_url": "https://apps.sfc.hk/publicregWeb/corp/BHR807/details?locale=en",
+  "email_subject": "Syntropic Capital — note on the recent rebrand",
+  "email_body": "Dear Service and Syntropic Capital Management,\n\nThis is Felix from Kroll in Hong Kong. The SFC public register shows that Pacific Alpha has been renamed to Syntropic Capital.\n\nRebrands often accompany broader changes — a new sponsor, a strategy refresh, or an organisational reshape — and these moments are often a natural time to revisit fund-level valuation policies and the operating arrangements behind them.\n\nKroll's Portfolio Valuation team works with SFC-regulated managers across Hong Kong on independent fair-value opinions for private equity and credit positions, and our adjacent FSCR colleagues support governance and regulatory engagement. Happy to set up an informal call if any of this would be useful as you transition.\n\nKind regards,\nFelix Engelhardt\n",
+  "variant_id": "C5-v2",
+  "email_body_hash": "18e3b11162",
+  "email_candidates": [
+    {
+      "email": "service@pachk.com",
+      "kind": "sfc_filed",
+      "confidence": "verified",
+      "evidence": "filed with SFC by the firm at licensing",
+      "fetched_at_utc": "2026-12-14T09:27:48.391845+00:00"
+    },
+    {
+      "email": "enquiry@syntcap.com",
+      "kind": "generic_on_site",
+      "confidence": "verified",
+      "ro": null
+    },
+    {
+      "email": "lujing.fan@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "FAN Lujing"
+    },
+    {
+      "email": "lujingfan@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "FAN Lujing"
+    },
+    {
+      "email": "lfan@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "FAN Lujing"
+    },
+    {
+      "email": "yin.lin@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIN Yin"
+    },
+    {
+      "email": "yinlin@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIN Yin"
+    },
+    {
+      "email": "ylin@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "LIN Yin"
+    },
+    {
+      "email": "xinbo.wang@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WANG Xinbo"
+    },
+    {
+      "email": "xinbowang@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WANG Xinbo"
+    },
+    {
+      "email": "xwang@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WANG Xinbo"
+    },
+    {
+      "email": "jin.wei@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WEI Jin"
+    },
+    {
+      "email": "jinwei@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WEI Jin"
+    },
+    {
+      "email": "jwei@syntcap.com",
+      "kind": "ro_guess",
+      "confidence": "medium",
+      "ro": "WEI Jin"
+    },
+    {
+      "email": "info@syntcap.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    },
+    {
+      "email": "contact@syntcap.com",
+      "kind": "generic_guess",
+      "confidence": "low"
+    }
+  ],
+  "asset_classes": "public_equity,public_credit,multi",
+  "illiq_likelihood": "low",
+  "aum_raw_string": "",
+  "aum_usd_m": "",
+  "parent_org": "",
+  "classification_source": "website",
+  "website_accuracy": "probable",
+  "sfc_filed_website": "www.pacific-alpha.com",
+  "hunter_hits": [],
+  "hunter_attempted_utc": "2026-12-14T10:02:53.104966+00:00"
+}

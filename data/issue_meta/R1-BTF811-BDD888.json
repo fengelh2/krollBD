@@ -19,6 +19,16 @@
   "email_body_hash": "46f5e4de7b",
   "email_candidates": [
     {
+      "email": "tianyu@hkbrightstar.com",
+      "kind": "hunter_io",
+      "confidence": "hunter_verified",
+      "ro": "WANG Tianyu",
+      "score": 74,
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null,
+      "evidence": "Hunter score 74 + AbstractAPI: quota_exhausted"
+    },
+    {
       "email": "compliance@apg-hk.com",
       "kind": "sfc_filed",
       "confidence": "verified",
@@ -32,5 +42,16 @@
   "aum_usd_m": "",
   "parent_org": "",
   "classification_source": "none",
-  "website_accuracy": "not_found"
+  "website_accuracy": "not_found",
+  "hunter_hits": [
+    {
+      "email": "tianyu@hkbrightstar.com",
+      "score": 74,
+      "ro": "WANG Tianyu",
+      "fetched_at_utc": "2026-12-14T10:03:14.528268+00:00",
+      "abstract_verdict": "quota_exhausted",
+      "abstract_detail": null
+    }
+  ],
+  "hunter_attempted_utc": "2026-12-14T10:03:14.528279+00:00"
 }
